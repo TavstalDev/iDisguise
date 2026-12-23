@@ -14,8 +14,8 @@ dependencies {
     compileOnly("org.spigotmc:spigot-api:1.18.2-R0.1-SNAPSHOT")
     compileOnly("com.googlecode.json-simple:json-simple:1.1.1")
 
-    implementation("org.bstats:bstats-bukkit:1.4")
-    implementation("com.github.cryptomorin:XSeries:9.10.0")
+    implementation("org.bstats:bstats-bukkit:3.2.1")
+    implementation("com.github.cryptomorin:XSeries:14.1.0")
 
     implementation(project(":idisguise-impl-v1_17_R1"))
     implementation(project(":idisguise-impl-v1_16_R3"))
