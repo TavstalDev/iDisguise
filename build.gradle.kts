@@ -5,7 +5,7 @@ import org.gradle.external.javadoc.StandardJavadocDocletOptions
 
 allprojects {
     group = "de.luisagrether.idisguise"
-    version = "6.0.4"
+    version = "6.0.5-SNAPSHOT"
 
     repositories {
         mavenCentral()
