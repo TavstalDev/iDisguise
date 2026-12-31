@@ -1,6 +1,6 @@
 # License for iDisguise
 
-Copyright &copy; Luisa R. Grether 2025
+Copyright &copy; Robin L. Grether 2026
 
 You may use, copy, and adapt excerpts of this repository — of any size — in your own projects, under the following conditions:
 1. **Non-commercial use:**  

@@ -48,11 +48,4 @@
   		</extension>
   	</extensions>
   </build>
-  
-  <distributionManagement>
-  	<repository>
-  		<id>luisagrether-repository-ftp</id>
-  		<url>sftp://ssh.strato.de/</url>
-  	</repository>
-  </distributionManagement>
 </project>

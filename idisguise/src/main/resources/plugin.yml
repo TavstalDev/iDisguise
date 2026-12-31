@@ -2,7 +2,7 @@ name: iDisguise
 main: de.luisagrether.idisguise.iDisguise
 version: ${project.version}
 api-version: 1.13
-author: LuisaGrether
+author: RobinGrether
 description: Disguise as a mob or other player.
 website: https://www.spigotmc.org/resources/idisguise.5509/
 loadbefore: [MinecraftTrainSimulator]

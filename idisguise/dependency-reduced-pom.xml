@@ -4,7 +4,7 @@
   <groupId>de.luisagrether.idisguise</groupId>
   <artifactId>idisguise</artifactId>
   <name>iDisguise</name>
-  <version>6.0.4</version>
+  <version>6.0.5</version>
   <description>Recode of the famous iDisguse plugin!</description>
   <build>
     <extensions>
@@ -90,12 +90,6 @@
       <scope>provided</scope>
     </dependency>
   </dependencies>
-  <distributionManagement>
-    <repository>
-      <id>luisagrether-repository-ftp</id>
-      <url>sftp://ssh.strato.de/</url>
-    </repository>
-  </distributionManagement>
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.build.timestamp.format>yyyy_MM_dd-HH_mm_ss</maven.build.timestamp.format>
